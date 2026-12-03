@@ -2,6 +2,10 @@
 .env
 .env.*
 
+.env
+.env.*
+!.env.example
+
 # Python virtual environments
 .venv/
 venv/
@@ -18,3 +22,12 @@ htmlcov/
 # IDE
 .vscode/
 .idea/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
